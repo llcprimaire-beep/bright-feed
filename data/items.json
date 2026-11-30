@@ -1,5 +1,52 @@
 [
   {
+    "id": "b9c3ac3bcb83e44e",
+    "title": "From Beloved Classics to Contemporary Hits: Listen to Nice News’ Holiday Music Playlist",
+    "normalizedTitle": "from beloved classics contemporary hits listen nice news holiday music playlist",
+    "sourceName": "Nice News",
+    "sourceUrl": "https://nicenews.com/culture/nice-news-holiday-music-playlist/",
+    "publishedAt": "2026-11-30T02:00:00.000Z",
+    "fetchedAt": "2026-11-30T14:55:57.330Z",
+    "excerpt": "The appropriate time to begin playing holiday music is hotly debated: Some people start as early as September while others insist it should wait until Dec. 1 (or at the very least until after Thanksgiving).",
+    "imageUrl": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/11/HolidayPlaylistHero.jpg",
+    "category": "people",
+    "dedupGroupId": "b9c3ac3bcb83e44e",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "039003f0aaaffaad",
+    "title": "Why climate lawsuits in Canada keep winning ground, one case at a time",
+    "normalizedTitle": "climate lawsuits canada keep winning ground one case time",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/11/why-climate-lawsuits-in-canada-keep-winning-ground-one-case-at-a-time/",
+    "publishedAt": "2026-11-30T00:00:30.000Z",
+    "fetchedAt": "2026-11-30T14:55:57.242Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Canada produces less than two percent of the world’s greenhouse gas emissions.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/law-theme-judge-antique-gavel-Depositphotos_188227458_S.jpg",
+    "category": "planet",
+    "dedupGroupId": "039003f0aaaffaad",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "e1665042e9b9708d",
+    "title": "7 ways to keep your house warm this winter and pay less for it",
+    "normalizedTitle": "7 ways keep your house warm this winter pay less",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/11/7-ways-to-keep-your-house-warm-this-winter-and-pay-less-for-it-2/",
+    "publishedAt": "2026-11-30T00:00:29.000Z",
+    "fetchedAt": "2026-11-30T14:55:57.240Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM The cheapest heat is the heat you don’t waste. A handful of small adjustments, most of them free, can keep your house warm through the coldest months while taking real money off your...",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/young-woman-red-hair-enjoys-Depositphotos_857431494_S.jpg",
+    "category": "science",
+    "dedupGroupId": "e1665042e9b9708d",
+    "alsoCoveredBy": [
+      {
+        "sourceName": "The Optimist Daily",
+        "sourceUrl": "https://www.optimistdaily.com/2026/11/7-ways-to-keep-your-house-warm-this-winter-and-pay-less-for-it/"
+      }
+    ]
+  },
+  {
     "id": "7d8f7647d3ca5b1f",
     "title": "Freddie Mercury soundalike gets 10,000 people to spontaneously sing Queen’s ‘Love of My Life’",
     "normalizedTitle": "freddie mercury soundalike gets 10 000 people spontaneously sing queen s love my life",
