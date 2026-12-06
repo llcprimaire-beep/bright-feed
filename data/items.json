@@ -1,5 +1,33 @@
 [
   {
+    "id": "0da69c482826346f",
+    "title": "Amazon Delivery Driver who Sang a Christmas Greeting to Doorbell Cam Gets Huge Surprise (MUST-SEE)",
+    "normalizedTitle": "amazon delivery driver who sang christmas greeting doorbell cam gets huge surprise must see",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
+    "publishedAt": "2026-12-06T15:18:11.000Z",
+    "fetchedAt": "2026-12-06T16:50:45.906Z",
+    "excerpt": "Richard Dunn and his family in Canton, Georgia, decided to treat their Christmas delivery drivers to free granola bars and candy on their front porch, but they also took the holiday kindness to a whole different level...",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jackson-the-singing-Amazon-delivery-driver-The-Dunns.jpeg",
+    "category": "planet",
+    "dedupGroupId": "0da69c482826346f",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "caad7f88ced1d256",
+    "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
+    "normalizedTitle": "teen makes 20k repairing reselling gaming consoles learned all youtube",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
+    "publishedAt": "2026-12-06T13:28:11.000Z",
+    "fetchedAt": "2026-12-06T16:50:45.838Z",
+    "excerpt": "A self-taught teenager has earned $20,000 in a couple months by fixing up and reselling old gaming consoles.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Zeeshan-Naveed-circuit-board-via-SWNS.jpeg",
+    "category": "people",
+    "dedupGroupId": "caad7f88ced1d256",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "8ac5a75ec4976740",
     "title": "Body language expert shares how to spot a fake smile from a real one and it’s all in the eyes",
     "normalizedTitle": "body language expert shares spot fake smile from real one s all eyes",
@@ -867,6 +895,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061205/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061206/"
       }
     ]
   },
@@ -50740,20 +50772,6 @@
     "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a2846aace76f16976f26318_ms-rachel-delaney-hall.jpg",
     "category": "people",
     "dedupGroupId": "d4d04d4f4dfdfb94",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "ebe1ccea44567dba",
-    "title": "The next 'No Kings' protest is on June 14. Vote for funny protest signs for a chance to win $1,000",
-    "normalizedTitle": "next no kings protest june 14 vote funny protest signs chance win 1 000",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/no-kings-protest-funny-sign-contest",
-    "publishedAt": "2026-06-09T15:39:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.366Z",
-    "excerpt": "We the People is a nationwide contest, a roast, and an online game show all rolled into one.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a28322e69e935fe2d1e72dc_no-kings-protest-signs.jpg",
-    "category": "people",
-    "dedupGroupId": "ebe1ccea44567dba",
     "alsoCoveredBy": []
   }
 ]
