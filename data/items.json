@@ -1,5 +1,33 @@
 [
   {
+    "id": "1d96540bd4e124ad",
+    "title": "Teen Raised $110K to Honor Pearl Harbor’s Legacy — And Used It to Create a 3D Experience You Can Access Online",
+    "normalizedTitle": "teen raised 110k honor pearl harbor s legacy used create 3d experience you can access online",
+    "sourceName": "Nice News",
+    "sourceUrl": "https://nicenews.com/humanity/harrison-johnson-pearl-harbor-virtual-reality-experience/",
+    "publishedAt": "2026-12-07T08:01:00.000Z",
+    "fetchedAt": "2026-12-07T14:44:03.190Z",
+    "excerpt": "When Nice News first spoke to Harrison Johnson back in 2023, he was on an important mission. Ten years old at the time, he had set out to raise $100,000 to honor the heroes and history connected to the Dec.",
+    "imageUrl": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Top-1024x768-2-1.jpg",
+    "category": "people",
+    "dedupGroupId": "1d96540bd4e124ad",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "18a9ad35ce3ee28a",
+    "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+    "normalizedTitle": "uzbekistan writing chapter young readers",
+    "sourceName": "Reasons to be Cheerful",
+    "sourceUrl": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+    "publishedAt": "2026-12-07T08:00:40.000Z",
+    "fetchedAt": "2026-12-07T14:44:03.185Z",
+    "excerpt": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue.",
+    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_3366.jpg",
+    "category": "planet",
+    "dedupGroupId": "18a9ad35ce3ee28a",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "95b0b1f65e8da6b0",
     "title": "13 everyday idioms that make zero sense until you know where they come from",
     "normalizedTitle": "13 everyday idioms that make zero sense until you know where they come from",
@@ -67,6 +95,34 @@
     "imageUrl": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/03/Rescue.png?w=1580&quality=82",
     "category": "people",
     "dedupGroupId": "79c5f361255587b8",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "7388128c1523274c",
+    "title": "Geminids, a supermoon and two planet parades: December’s sky calendar",
+    "normalizedTitle": "geminids supermoon two planet parades december s sky calendar",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/geminids-a-supermoon-and-two-planet-parades-decembers-sky-calendar/",
+    "publishedAt": "2026-12-07T00:00:42.000Z",
+    "fetchedAt": "2026-12-07T14:44:03.182Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM On December 23, the full moon will sit 221,667 miles (about 356,700 kilometers) from Earth, the closest it has come since 2018.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/geminid-meteor-in-the-night-Depositphotos_107459506_S.jpg",
+    "category": "science",
+    "dedupGroupId": "7388128c1523274c",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "7087119f7e4e2212",
+    "title": "World’s largest wildlife crossing opens over LA freeway",
+    "normalizedTitle": "world s largest wildlife crossing opens la freeway",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/",
+    "publishedAt": "2026-12-07T00:00:11.000Z",
+    "fetchedAt": "2026-12-07T14:44:03.174Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Image alt text: The Wallis Annenberg wildlife crossing covered in native plants above Highway 101 near Los Angeles The world’s largest wildlife crossing is officially open, and...",
+    "imageUrl": null,
+    "category": "animals",
+    "dedupGroupId": "7087119f7e4e2212",
     "alsoCoveredBy": []
   },
   {
