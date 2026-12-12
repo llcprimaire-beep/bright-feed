@@ -52170,47 +52170,5 @@
     "category": "animals",
     "dedupGroupId": "72f48d316701bacb",
     "alsoCoveredBy": []
-  },
-  {
-    "id": "a26ef9e6e70c9a11",
-    "title": "Proposed data centers would cover 14% of this Pennsylvania town. Locals are fighting back",
-    "normalizedTitle": "proposed data centers would cover 14 this pennsylvania town locals fighting back",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/data-centers-archbald-pennsylvania",
-    "publishedAt": "2026-06-15T21:26:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.370Z",
-    "excerpt": "Residents of Archbald, Pennsylvania are creating the blueprint for how to protecting communities from the noise, heat, and utility costs of massive data centers.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a306d0fe9fbda632c023d8a_data-centers-archbald-pennsylvania.jpg",
-    "category": "people",
-    "dedupGroupId": "a26ef9e6e70c9a11",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "0d38f5593cfe2f44",
-    "title": "Greg Abbott banned rainbow crosswalks in Texas. So El Paso wrapped Pride flags around their street lights instead",
-    "normalizedTitle": "greg abbott banned rainbow crosswalks texas so el paso wrapped pride flags around their street lights instead",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/texas-rainbow-crosswalks-pride-ban-street-lights",
-    "publishedAt": "2026-06-15T17:48:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.370Z",
-    "excerpt": "City officials collaborated with local LGBTQ+ communities to find a legal loophole around Governor Abbott’s 2025 order.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a303a5e93aec6aa98fd9672_pride-crosswalk-ban-street-lights.jpg",
-    "category": "people",
-    "dedupGroupId": "0d38f5593cfe2f44",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "b27cee05bde3adf4",
-    "title": "A man ran the length of the UK, fundraising in memory of his parents. Then Harry Styles donated to his cause",
-    "normalizedTitle": "man ran length uk fundraising memory his parents then harry styles donated his cause",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/loz-denis-harry-styles-running-uk",
-    "publishedAt": "2026-06-15T17:29:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.369Z",
-    "excerpt": "The runner also received complimentary tickets to see Styles’ “Together, Together” tour.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a3035abbf3a56042779633c_loz-denis-harry-styles-running-uk.jpg",
-    "category": "people",
-    "dedupGroupId": "b27cee05bde3adf4",
-    "alsoCoveredBy": []
   }
 ]
