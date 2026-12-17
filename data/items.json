@@ -1,5 +1,47 @@
 [
   {
+    "id": "e016482ad602cd67",
+    "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+    "normalizedTitle": "congress clears way pet shelters receive donations that would otherwise be thrown out",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+    "publishedAt": "2026-12-17T14:00:31.000Z",
+    "fetchedAt": "2026-12-17T14:54:02.453Z",
+    "excerpt": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
+    "category": "animals",
+    "dedupGroupId": "e016482ad602cd67",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "320ea4b72dd2c234",
+    "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+    "normalizedTitle": "sistine chapel andes sumptuous murals reopen following years restoration",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+    "publishedAt": "2026-12-17T12:30:08.000Z",
+    "fetchedAt": "2026-12-17T14:54:02.387Z",
+    "excerpt": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Curahuara-de-Carangas-church-by-U.S.-Embassy-and-Jose-Ignacio-Camacho-CC-BY-SA-3.jpg",
+    "category": "people",
+    "dedupGroupId": "320ea4b72dd2c234",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "0af07a157cc2aaf0",
+    "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+    "normalizedTitle": "nature has been talking all along we re finally learning listen",
+    "sourceName": "Reasons to be Cheerful",
+    "sourceUrl": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+    "publishedAt": "2026-12-17T08:00:32.000Z",
+    "fetchedAt": "2026-12-17T14:54:02.254Z",
+    "excerpt": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms.",
+    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/Brian-House.jpg",
+    "category": "planet",
+    "dedupGroupId": "0af07a157cc2aaf0",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "f32500a7ae8dc1b0",
     "title": "Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks",
     "normalizedTitle": "emily blunt teared up explaining john krasinski helped her overcome panic attacks",
@@ -67,6 +109,34 @@
     "imageUrl": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/child-opening-christmas-gift.jpg?w=1024",
     "category": "people",
     "dedupGroupId": "b439ad0fd2fc0b70",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "588b8304415b005f",
+    "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
+    "normalizedTitle": "lebanon sierra leone show free care cuts maternal mortality",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+    "publishedAt": "2026-12-17T00:00:34.000Z",
+    "fetchedAt": "2026-12-17T14:54:02.251Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/baby-foot-Depositphotos_35951993_S.jpg",
+    "category": "science",
+    "dedupGroupId": "588b8304415b005f",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "820d93585b2b8e52",
+    "title": "Fermented foods vs. probiotics: what your gut gets from each",
+    "normalizedTitle": "fermented foods vs probiotics your gut gets from each",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/fermented-foods-vs-probiotics-what-your-gut-gets-from-each/",
+    "publishedAt": "2026-12-17T00:00:24.000Z",
+    "fetchedAt": "2026-12-17T14:54:02.248Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe you can relate: you’re standing in the grocery store, a jar of kimchi in one hand, wondering whether it’s doing anything for you, while a few aisles over there’s a whole wall...",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/probiotics-food-background-kimchi-beet-Depositphotos_245691060_S.jpg",
+    "category": "science",
+    "dedupGroupId": "820d93585b2b8e52",
     "alsoCoveredBy": []
   },
   {
@@ -53323,20 +53393,6 @@
     "imageUrl": "https://inbox-media-offload.nicenews.com/wp-content/uploads/2026/06/file-20260528-57-kvzfv-1024x712.jpg",
     "category": "people",
     "dedupGroupId": "828726f6341064c1",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "4f104e04e0eb4154",
-    "title": "Good News This Week: June 20, 2026 - Sharks, Groceries, & Girl Dads",
-    "normalizedTitle": "good news this week june 20 2026 sharks groceries girl dads",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/good-news-this-week-june-20-2026",
-    "publishedAt": "2026-06-20T12:00:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.372Z",
-    "excerpt": "Your weekly roundup of the best good news worth celebrating...",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a35cb532b0b43b30d64c36c_Good-News-This-Week-June-20-2026.jpg",
-    "category": "people",
-    "dedupGroupId": "4f104e04e0eb4154",
     "alsoCoveredBy": []
   }
 ]
