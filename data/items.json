@@ -1,5 +1,61 @@
 [
   {
+    "id": "968a4ca42d71b0c4",
+    "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+    "normalizedTitle": "critically endangered crocodile reintroduction celebrated miracle orinoco",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+    "publishedAt": "2026-12-18T14:00:32.000Z",
+    "fetchedAt": "2026-12-18T14:42:50.813Z",
+    "excerpt": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
+    "category": "animals",
+    "dedupGroupId": "968a4ca42d71b0c4",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "20633eedc6b68822",
+    "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+    "normalizedTitle": "christmas lights were this pest control boss chance keep his team employed winter",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+    "publishedAt": "2026-12-18T12:30:50.000Z",
+    "fetchedAt": "2026-12-18T14:42:50.730Z",
+    "excerpt": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-Bryan-Carbone-1.jpg",
+    "category": "people",
+    "dedupGroupId": "20633eedc6b68822",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "cf8372e38f7c7ce4",
+    "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+    "normalizedTitle": "she received 500 000 christmas cards dying wish then lived tell story 66 years later",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+    "publishedAt": "2026-12-18T11:30:12.000Z",
+    "fetchedAt": "2026-12-18T14:42:50.594Z",
+    "excerpt": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
+    "category": "people",
+    "dedupGroupId": "cf8372e38f7c7ce4",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "ae257c613842d670",
+    "title": "The Traveling Museum of Palestinian Nature",
+    "normalizedTitle": "traveling museum palestinian nature",
+    "sourceName": "Reasons to be Cheerful",
+    "sourceUrl": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+    "publishedAt": "2026-12-18T08:00:27.000Z",
+    "fetchedAt": "2026-12-18T14:42:50.402Z",
+    "excerpt": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation.",
+    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/bat-palestine-museum.jpg",
+    "category": "planet",
+    "dedupGroupId": "ae257c613842d670",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "7514a6075ae3afd2",
     "title": "UK students are pushing fossil fuel recruitment off campus",
     "normalizedTitle": "uk students pushing fossil fuel recruitment off campus",
@@ -1059,6 +1115,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061213/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061218/"
       }
     ]
   },
