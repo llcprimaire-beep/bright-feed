@@ -1,5 +1,19 @@
 [
   {
+    "id": "5da291cb70d650c8",
+    "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+    "normalizedTitle": "safe water saved 3 8 million lives more good news from this week december 19 2026",
+    "sourceName": "Good Good Good",
+    "sourceUrl": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
+    "publishedAt": "2026-12-19T13:00:00.000Z",
+    "fetchedAt": "2026-12-19T16:35:37.119Z",
+    "excerpt": "Your weekly roundup of the best good news worth celebrating...",
+    "imageUrl": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2537fcff7c82ac029a981a_Good-News-This-Week-December-19-2026.jpg",
+    "category": "people",
+    "dedupGroupId": "5da291cb70d650c8",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "25ea894f90b7a649",
     "title": "Good News in History, December 19",
     "normalizedTitle": "good news history december 19",
@@ -11,7 +25,16 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Thomas-Paine-Common-Sense.jpg",
     "category": "people",
     "dedupGroupId": "25ea894f90b7a649",
-    "alsoCoveredBy": []
+    "alsoCoveredBy": [
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061216/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061218/"
+      }
+    ]
   },
   {
     "id": "2363355ca9be2100",
