@@ -1,5 +1,19 @@
 [
   {
+    "id": "25ea894f90b7a649",
+    "title": "Good News in History, December 19",
+    "normalizedTitle": "good news history december 19",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/events061219/",
+    "publishedAt": "2026-12-19T08:00:00.000Z",
+    "fetchedAt": "2026-12-19T09:58:05.830Z",
+    "excerpt": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Thomas-Paine-Common-Sense.jpg",
+    "category": "people",
+    "dedupGroupId": "25ea894f90b7a649",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "2363355ca9be2100",
     "title": "Musician shows how 1990s grunge songs used the same 3-note sequence, and now we can’t unhear it",
     "normalizedTitle": "musician shows 1990s grunge songs used same 3 note sequence now we can t unhear",
@@ -53999,20 +54013,6 @@
     "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a39673dca44306310483a06_mountain-bongo-trail-camera.jpg",
     "category": "planet",
     "dedupGroupId": "96c3b17bddc98728",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "b758075ab2f29d34",
-    "title": "The Coffee Academy Serving Up Career Paths",
-    "normalizedTitle": "coffee academy serving up career paths",
-    "sourceName": "Reasons to be Cheerful",
-    "sourceUrl": "https://reasonstobecheerful.world/well-grounded-coffee-jobs/",
-    "publishedAt": "2026-06-22T08:00:28.000Z",
-    "fetchedAt": "2026-07-06T04:21:28.372Z",
-    "excerpt": "“I’ve been told a lot that this is the best coffee on this street,” says Sana Pishgoo, owner of Shiraz Patisserie in north London.",
-    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/06/1c258399-bd00-4d8c-b4af-e53346b97200.jpg",
-    "category": "planet",
-    "dedupGroupId": "b758075ab2f29d34",
     "alsoCoveredBy": []
   }
 ]
