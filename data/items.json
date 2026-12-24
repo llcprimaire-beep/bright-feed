@@ -1,5 +1,47 @@
 [
   {
+    "id": "bba4d7c984b50134",
+    "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+    "normalizedTitle": "three inmates rush burning home rescue 2 children their grandmother",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+    "publishedAt": "2026-12-24T15:00:26.000Z",
+    "fetchedAt": "2026-12-24T15:27:45.971Z",
+    "excerpt": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+    "category": "people",
+    "dedupGroupId": "bba4d7c984b50134",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "5e39f0c14facbf7f",
+    "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+    "normalizedTitle": "twins born 23 weeks spend first christmas together 509 days nicu",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+    "publishedAt": "2026-12-24T13:00:09.000Z",
+    "fetchedAt": "2026-12-24T15:27:45.863Z",
+    "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with...",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
+    "category": "people",
+    "dedupGroupId": "5e39f0c14facbf7f",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "bd12752a0103ff55",
+    "title": "What Gift Does Your Dog Really Want for Christmas?",
+    "normalizedTitle": "gift does your dog really want christmas",
+    "sourceName": "Nice News",
+    "sourceUrl": "https://nicenews.com/environment/what-gift-does-your-dog-really-want-for-christmas/",
+    "publishedAt": "2026-12-24T07:25:13.000Z",
+    "fetchedAt": "2026-12-24T15:27:45.648Z",
+    "excerpt": "A stocking and a wrapped gift? A holiday sweater with antlers on it? A photo sitting huddled on Santa’s lap? A hug from Uncle Bob?",
+    "imageUrl": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Dog-Christmas-Embed-1.jpg",
+    "category": "animals",
+    "dedupGroupId": "bd12752a0103ff55",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "e55c687c6be0d928",
     "title": "Ethan Hawke lovingly explains why dogs ‘get life’ more than most humans do",
     "normalizedTitle": "ethan hawke lovingly explains dogs get life more than most humans do",
@@ -499,6 +541,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061222/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061224/"
       }
     ]
   },
@@ -55126,62 +55172,6 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/2-marble-busts-found-in-garden-by-Hansons-Auctioneers-SWNS.jpg",
     "category": "people",
     "dedupGroupId": "429b270e37ab3f64",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "00ef5b9e6abfc697",
-    "title": "Drones are Saving Hundreds of Fawns From Mower Deaths in Germany (WATCH)",
-    "normalizedTitle": "drones saving hundreds fawns from mower deaths germany watch",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/drones-are-saving-hundreds-of-fawns-from-mower-deaths-in-germany-watch/",
-    "publishedAt": "2026-06-27T15:00:54.000Z",
-    "fetchedAt": "2026-07-06T04:21:30.905Z",
-    "excerpt": "A Bavarian wildlife rescue organization is using thermal imaging drones to locate and rescue vulnerable fawns hidden in tall meadow grass ahead of the annual mowing season.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/Deer-fawn-sleeps-hidden-in-grass-Erika-Fletcher-wHdFa4F1zRA-unsplash.jpg",
-    "category": "animals",
-    "dedupGroupId": "00ef5b9e6abfc697",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "787d961cd6a1995b",
-    "title": "Good News This Week: June 27, 2026 - Elks, Corals, & Wildlife Crossings",
-    "normalizedTitle": "good news this week june 27 2026 elks corals wildlife crossings",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/good-news-this-week-june-27-2026",
-    "publishedAt": "2026-06-27T12:00:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:30.737Z",
-    "excerpt": "Your weekly roundup of the best good news worth celebrating...",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a3ed80a08df54301c4c9b91_Good-News-This-Week-June-27-2026.jpg",
-    "category": "animals",
-    "dedupGroupId": "787d961cd6a1995b",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "ea1293faa13ebd96",
-    "title": "Hospital Opens Roof Garden Where Critical Care Patients Can Enjoy the Outdoors for Hours With Full Care",
-    "normalizedTitle": "hospital opens roof garden where critical care patients can enjoy outdoors hours full care",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/hospital-opens-roof-garden-where-critical-care-patients-can-enjoy-outdoors-for-hours/",
-    "publishedAt": "2026-06-27T11:00:13.000Z",
-    "fetchedAt": "2026-07-06T04:21:30.736Z",
-    "excerpt": "A hospital in south London opened a garden on its rooftop where Critical Care patients can spend hours in the fresh air and sunlight.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/The-Kings-Critical-Care-Roof-Garden-Courtesy-Kings-College-Hospital.jpg",
-    "category": "animals",
-    "dedupGroupId": "ea1293faa13ebd96",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "6d7d7d2662c3a434",
-    "title": "Your Weekly Horoscope – ‘Free Will Astrology’ by Rob Brezsny",
-    "normalizedTitle": "your weekly horoscope free will astrology rob brezsny",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-6-27-2026/",
-    "publishedAt": "2026-06-27T10:00:28.000Z",
-    "fetchedAt": "2026-07-06T04:21:30.662Z",
-    "excerpt": "Our partner Rob Brezsny, whose latest book is Astrology Is Real: Revelations from My Life as an Oracle, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-    "category": "animals",
-    "dedupGroupId": "6d7d7d2662c3a434",
     "alsoCoveredBy": []
   }
 ]
