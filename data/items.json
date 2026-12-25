@@ -1,5 +1,33 @@
 [
   {
+    "id": "c66e9ff80cab6bff",
+    "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+    "normalizedTitle": "17 year old sock kid collects donates more than 20 000 winter items 10 years",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+    "publishedAt": "2026-12-25T14:00:48.000Z",
+    "fetchedAt": "2026-12-25T15:30:05.813Z",
+    "excerpt": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000...",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg",
+    "category": "people",
+    "dedupGroupId": "c66e9ff80cab6bff",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "428479acd3b6832e",
+    "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+    "normalizedTitle": "christmas miracle arrives viral video helps 81 year old finally retire",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+    "publishedAt": "2026-12-25T13:00:43.000Z",
+    "fetchedAt": "2026-12-25T15:30:05.698Z",
+    "excerpt": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp",
+    "category": "people",
+    "dedupGroupId": "428479acd3b6832e",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "e79eb4abb7858301",
     "title": "Wildlife researchers discover tigers doing something we previously thought went against their very nature",
     "normalizedTitle": "wildlife researchers discover tigers doing something we previously thought went against their very nature",
@@ -713,6 +741,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061224/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061225/"
       }
     ]
   },
@@ -55284,34 +55316,6 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/Illustration-planets-TOI-791b-and-TOI-791c-with-host-star-TOI-791-Credit-NASA-and-Daniel-Rutter.jpg",
     "category": "animals",
     "dedupGroupId": "2df042aaa102f250",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "552dfdcc4adc0014",
-    "title": "Woman Wins Lottery And Immediately Gives Neighbor 5,000 to Take the Family on Vacation",
-    "normalizedTitle": "woman wins lottery immediately gives neighbor 5 000 take family vacation",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/woman-wins-lottery-and-immediately-gives-neighbor-5000-for-family-vacation/",
-    "publishedAt": "2026-06-28T13:16:25.000Z",
-    "fetchedAt": "2026-07-06T04:21:31.125Z",
-    "excerpt": "A 48-year-old woman who won a million in the lottery immediately gave her neighbors a gift of five thousand, so they can travel on their first family vacation abroad.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/Honorata-Jamrozik-and-husband-win-lottery-Omaze-SWNS.jpg",
-    "category": "animals",
-    "dedupGroupId": "552dfdcc4adc0014",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "30a195d15dab459b",
-    "title": "Intrigue From 17th C. Shipwreck Carrying Moroccan Gold Coins is Solved After 30 Years",
-    "normalizedTitle": "intrigue from 17th c shipwreck carrying moroccan gold coins solved 30 years",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/intrigue-of-17th-century-shipwreck-carrying-gold-coins-is-solved-after-30-years/",
-    "publishedAt": "2026-06-28T11:00:32.000Z",
-    "fetchedAt": "2026-07-06T04:21:31.053Z",
-    "excerpt": "A shipwreck off the British coast, including a treasure of hundreds of gold coins, has finally been identified after 30 years.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/Gold-recovered-from-centuries-old-shipwreck-discovered-off-the-south-coast-of-England-via-South-West-Maritime-Archaeology-and-Dave-Parham-SWNS.jpg",
-    "category": "people",
-    "dedupGroupId": "30a195d15dab459b",
     "alsoCoveredBy": []
   }
 ]
