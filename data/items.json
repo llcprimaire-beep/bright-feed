@@ -1,5 +1,33 @@
 [
   {
+    "id": "5878b062b73365dd",
+    "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+    "normalizedTitle": "l collects 3 3bil gallons water during recent storms equal 5 000 olympic sized pools",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+    "publishedAt": "2026-12-27T19:28:23.000Z",
+    "fetchedAt": "2026-12-27T20:24:15.047Z",
+    "excerpt": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized...",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
+    "category": "people",
+    "dedupGroupId": "5878b062b73365dd",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "43c6a5bd5b5a2563",
+    "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+    "normalizedTitle": "greeks uncover ancient mosaic floor hall where aristotle taught made thousands pebbles",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+    "publishedAt": "2026-12-27T16:39:05.000Z",
+    "fetchedAt": "2026-12-27T20:24:14.971Z",
+    "excerpt": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Detail-of-a-nymph-from-mosaic-floor-in-Mieza-copyright-Greek-Ministry-of-Culture.jpg",
+    "category": "people",
+    "dedupGroupId": "43c6a5bd5b5a2563",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "da6fe778ed96cb33",
     "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
     "normalizedTitle": "couple s back road whim leads them save motorists crashed frozen lake",
@@ -25,7 +53,20 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/double-fantasy-LP-cover.jpg",
     "category": "people",
     "dedupGroupId": "8854f3e091dea066",
-    "alsoCoveredBy": []
+    "alsoCoveredBy": [
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061224/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061225/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061226/"
+      }
+    ]
   },
   {
     "id": "84828c69e910c6a1",
@@ -55211,104 +55252,6 @@
     "imageUrl": "https://inbox-media-offload.nicenews.com/wp-content/uploads/2026/06/676785547_1543376341126763_1110271364656787900_n-1-1024x701.jpg",
     "category": "planet",
     "dedupGroupId": "13f2972016d8da4a",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "54df9f95d1d7be49",
-    "title": "With America's 250th around the corner, it's important to know the difference between patriotism and nationalism",
-    "normalizedTitle": "america s 250th around corner s important know difference between patriotism nationalism",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/patriotism-vs-nationalism",
-    "publishedAt": "2026-06-30T19:35:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.716Z",
-    "excerpt": "There's a difference. And it's not just important to scholars, but all citizens.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a3d97e90e46835affe8a2fc_patriotism-vs-nationalism.jpg",
-    "category": "people",
-    "dedupGroupId": "54df9f95d1d7be49",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "b853620d76999935",
-    "title": "12 Best Ways To Celebrate Disability Pride Month",
-    "normalizedTitle": "12 best ways celebrate disability pride month",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/how-to-celebrate-disability-pride-month",
-    "publishedAt": "2026-06-30T18:55:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.716Z",
-    "excerpt": "July is Disability Pride Month — a time for all disabled people to unapologetically celebrate our bodies as they are. Whether you are disabled or an ally, Disability Pride Month is full of so much to celebrate.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6863eb89404945b7759482c5_Disability-Pride-Month-Flag.jpg",
-    "category": "people",
-    "dedupGroupId": "b853620d76999935",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "7f68f479b3f11ec3",
-    "title": "Herculean Effort to Restore Mozambique’s Rhino Population Succeeds with 61 Animals Moved There",
-    "normalizedTitle": "herculean effort restore mozambique s rhino population succeeds 61 animals moved there",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/herculean-effort-to-restore-mozambiques-rhino-population-succeeds-with-61-animals-moved-there/",
-    "publishedAt": "2026-06-30T18:30:26.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.716Z",
-    "excerpt": "9 female white rhino have been reintroduced to one of Mozambique’s southern national parks as part of a mammoth undertaking to bring back species the country has lost.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/credit-Peace-Parks-Foundation-©.jpg",
-    "category": "animals",
-    "dedupGroupId": "7f68f479b3f11ec3",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "fb76a753036c8159",
-    "title": "Scientists just cleared an endangered species' name — with the help of camera traps",
-    "normalizedTitle": "scientists just cleared endangered species name help camera traps",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/trail-cameras-honduras-endangered-species-tapir",
-    "publishedAt": "2026-06-30T18:22:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.644Z",
-    "excerpt": "The Baird’s tapir had long been accused of cassava theft. Researchers stepped in to see what was really going on.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a440859286975e0c8806be1_endangered-species-trail-cameras.jpg",
-    "category": "science",
-    "dedupGroupId": "fb76a753036c8159",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "9dca967d8799103a",
-    "title": "This first-of-its-kind wildlife overpass crosses a 6-lane highway. People can walk across it, too",
-    "normalizedTitle": "this first kind wildlife overpass crosses 6 lane highway people can walk across too",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/san-antonio-wildlife-crossing-phil-hardberger-park",
-    "publishedAt": "2026-06-30T17:12:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.643Z",
-    "excerpt": "The Robert L.B. Tobin Land Bridge has won awards for “balancing the needs of humans and non-humans alike.”",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a43f14e3c5862ab593ec5f8_san-antonio-wildlife-crossing-phil-hardberger-park.jpg",
-    "category": "animals",
-    "dedupGroupId": "9dca967d8799103a",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "2d0d6968d2e8256c",
-    "title": "A 250-pound sea turtle was found stranded on the highway, unable to move. She left rescuers with a single egg",
-    "normalizedTitle": "250 pound sea turtle was found stranded highway unable move she left rescuers single egg",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/tybee-island-sea-turtle-on-highway-rescue",
-    "publishedAt": "2026-06-30T16:00:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.643Z",
-    "excerpt": "The Loggerhead desperately needed help getting back to the water. Rescuers got there just in time.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a43e6d3d274a67970f70d14_tybee-island-sea-turtle-on-highway-rescue.jpg",
-    "category": "animals",
-    "dedupGroupId": "2d0d6968d2e8256c",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "580b3c49f5754ee8",
-    "title": "Dad Gave Up His Old Mustang to Raise 6 Kids. Decades Later, His Son Got it Back",
-    "normalizedTitle": "dad gave up his old mustang raise 6 kids decades later his son got back",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/dad-gave-up-his-old-mustang-to-raise-6-children-decades-later-his-son-got-it-back/",
-    "publishedAt": "2026-06-30T15:30:42.000Z",
-    "fetchedAt": "2026-07-06T04:21:32.643Z",
-    "excerpt": "It was a 1969 Mustang Mach 1, Daniel Allen would tell his boys; the best car he’d ever owned. And he traded it away to make room for his growing family. Every time Mr.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/06/Shane-Allens-dad-Daniel-credit-family-photo.jpg",
-    "category": "people",
-    "dedupGroupId": "580b3c49f5754ee8",
     "alsoCoveredBy": []
   }
 ]
