@@ -461,6 +461,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061228/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061229/"
       }
     ]
   },
@@ -55368,48 +55372,6 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/3-year-old-Moran-left-and-Mr.-Cantillo-right-rescued-from-disaster-credit-office-of-the-Acting-President-of-Venezuela-via-SWNS-2.jpg",
     "category": "people",
     "dedupGroupId": "db88f78f66cf81c3",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "f90556ec07d38bb9",
-    "title": "July Fireworks Include 2 Separate Meteor Showers to Light up the Night Sky Late in the Month",
-    "normalizedTitle": "july fireworks include 2 separate meteor showers light up night sky late month",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/july-fireworks-include-2-separate-meteor-showers-to-light-up-the-night-sky-late-in-the-month/",
-    "publishedAt": "2026-07-02T11:00:50.000Z",
-    "fetchedAt": "2026-07-06T04:21:33.644Z",
-    "excerpt": "With plenty to see across the firmament this month, one event surely stands out for stargazers: when 2 meteor showers bombard the sky over the last nights of July.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/The-Southern-Delta-Aquariids-credit-Diana-Robinson-CC-2.0.-via-Flickr.jpg",
-    "category": "people",
-    "dedupGroupId": "f90556ec07d38bb9",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "e236ad3c900e0c1b",
-    "title": "The Spark: Would You Drive Six Hours to Save a Hummingbird?",
-    "normalizedTitle": "spark would you drive six hours save hummingbird",
-    "sourceName": "Reasons to be Cheerful",
-    "sourceUrl": "https://reasonstobecheerful.world/the-spark-wildlife-care/",
-    "publishedAt": "2026-07-02T08:00:08.000Z",
-    "fetchedAt": "2026-07-06T04:21:33.571Z",
-    "excerpt": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice.",
-    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/06/IMG_3368-scaled.jpg",
-    "category": "animals",
-    "dedupGroupId": "e236ad3c900e0c1b",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "bceeb830f0ee9890",
-    "title": "Can provocative climate messaging on OnlyFans cut through social media’s noise?",
-    "normalizedTitle": "can provocative climate messaging onlyfans cut through social media s noise",
-    "sourceName": "Positive News",
-    "sourceUrl": "https://www.positive.news/environment/can-provocative-climate-messaging-on-only-fans-cut-through-social-medias-noise/",
-    "publishedAt": "2026-07-02T07:00:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:33.571Z",
-    "excerpt": "A climate narrator is using OnlyFans to reach new audiences in unlikely places. It turns out, people listen The post Can provocative climate messaging on OnlyFans cut through social media’s noise?",
-    "imageUrl": "https://www.positive.news/wp-content/uploads/2026/06/Jessica-Riches-02-copy.jpg",
-    "category": "animals",
-    "dedupGroupId": "bceeb830f0ee9890",
     "alsoCoveredBy": []
   }
 ]
