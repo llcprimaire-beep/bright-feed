@@ -1,5 +1,33 @@
 [
   {
+    "id": "74ff81f0757e6d3f",
+    "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+    "normalizedTitle": "deforestation two brazil s critical ecosystems slows lowest level record 2026",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+    "publishedAt": "2026-12-30T14:00:39.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.566Z",
+    "excerpt": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+    "category": "planet",
+    "dedupGroupId": "74ff81f0757e6d3f",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "1d1ccbd428760088",
+    "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+    "normalizedTitle": "food drive started abandoned port potty celebrates ten years feeding community",
+    "sourceName": "Good News Network",
+    "sourceUrl": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+    "publishedAt": "2026-12-30T12:30:15.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.341Z",
+    "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
+    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+    "category": "people",
+    "dedupGroupId": "1d1ccbd428760088",
+    "alsoCoveredBy": []
+  },
+  {
     "id": "7b597d71637fc16d",
     "title": "Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it",
     "normalizedTitle": "turns out dogs love baby talk all we ve got science prove",
@@ -67,6 +95,76 @@
     "imageUrl": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/cokesign-e1798505014899.jpg?w=1600&quality=82",
     "category": "people",
     "dedupGroupId": "0f7e4e9c9fe0e8be",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "ff56e01d70d52ce3",
+    "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+    "normalizedTitle": "investing planetary health could unlock 20 trillion year 2070 un",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+    "publishedAt": "2026-12-30T00:00:53.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.091Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+    "category": "science",
+    "dedupGroupId": "ff56e01d70d52ce3",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "5639bbd0afd6ecee",
+    "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+    "normalizedTitle": "wastebar turns cigarette butt waste food currency netherlands",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+    "publishedAt": "2026-12-30T00:00:45.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.089Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/10-11.png",
+    "category": "science",
+    "dedupGroupId": "5639bbd0afd6ecee",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "6e63e75640f6cb08",
+    "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+    "normalizedTitle": "meet bioloon biodegradable balloon aiming shelves 2028",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+    "publishedAt": "2026-12-30T00:00:29.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.087Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
+    "category": "science",
+    "dedupGroupId": "6e63e75640f6cb08",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "d7fcfb9d8a772499",
+    "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+    "normalizedTitle": "yale will offer free tuition families earning under 200 000 starting 2026",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+    "publishedAt": "2026-12-30T00:00:14.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.085Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
+    "category": "science",
+    "dedupGroupId": "d7fcfb9d8a772499",
+    "alsoCoveredBy": []
+  },
+  {
+    "id": "a8e90992f5374477",
+    "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+    "normalizedTitle": "paying people protect rainforest rewriting colonial history tiny african island",
+    "sourceName": "The Optimist Daily",
+    "sourceUrl": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+    "publishedAt": "2026-12-30T00:00:11.000Z",
+    "fetchedAt": "2026-12-30T15:48:00.083Z",
+    "excerpt": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off.",
+    "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
+    "category": "planet",
+    "dedupGroupId": "a8e90992f5374477",
     "alsoCoveredBy": []
   },
   {
@@ -759,6 +857,10 @@
       {
         "sourceName": "Good News Network",
         "sourceUrl": "https://www.goodnewsnetwork.org/events061229/"
+      },
+      {
+        "sourceName": "Good News Network",
+        "sourceUrl": "https://www.goodnewsnetwork.org/events061230/"
       }
     ]
   },
@@ -55470,90 +55572,6 @@
     "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2023/08/Taylor-Swift-in-Arlington-Texas-2023.-CC-Ronald-S-Woan-e1692307148587.jpg",
     "category": "people",
     "dedupGroupId": "c59e64ce5af160fb",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "a6bb7bc8d9b0f792",
-    "title": "The Majestic ‘Gloucester Tree’ Reopens to Climbers in Australia After 3 Years of Repair",
-    "normalizedTitle": "majestic gloucester tree reopens climbers australia 3 years repair",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/the-majestic-gloucester-tree-reopens-to-climbers-in-australia-after-3-years-of-repair/",
-    "publishedAt": "2026-07-03T15:30:09.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.748Z",
-    "excerpt": "In one of Australia’s premier wine regions, a woody tourist icon closed for 3 years has reopened to the relief of locals.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/Would-you-make-the-climb-without-a-harnass-credit-DBCA-supplied-to-ABC-News.jpg",
-    "category": "people",
-    "dedupGroupId": "a6bb7bc8d9b0f792",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "d3ad494213e0580e",
-    "title": "Students trade lecture halls for tree canopies in hands-on forestry course",
-    "normalizedTitle": "students trade lecture halls tree canopies hands forestry course",
-    "sourceName": "Good Good Good",
-    "sourceUrl": "https://www.goodgoodgood.co/articles/students-climb-trees-to-learn-forestry",
-    "publishedAt": "2026-07-03T14:05:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.675Z",
-    "excerpt": "After observing how many forestry courses gave students limited chances to learn through hands-on experiences, one professor attended a workshop to gain tree-climbing skills and pass them on to her pupils.",
-    "imageUrl": "https://cdn.prod.website-files.com/5f6cc9cd16d59d990c8fca33/6a3ee332136f7c5ed7f60abb_students-climb-trees.jpg",
-    "category": "planet",
-    "dedupGroupId": "d3ad494213e0580e",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "6c4bb1ecca260436",
-    "title": "Simply Add Water to Diesel Fuel to Cut Engine Pollution by 67%–with No Loss in Efficiency",
-    "normalizedTitle": "simply add water diesel fuel cut engine pollution 67 no loss efficiency",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/simply-add-water-to-diesel-fuel-to-cut-engine-pollution-by-67-with-no-loss-in-efficiency/",
-    "publishedAt": "2026-07-03T13:00:53.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.674Z",
-    "excerpt": "You can reduce your diesel engine’s emissions by 60% with THIS surprisingly simple solution—just add water.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/diesel-gas-pump-credit-Rob-Wingate.jpg",
-    "category": "people",
-    "dedupGroupId": "6c4bb1ecca260436",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "57a72f54ba7b1f26",
-    "title": "Yet More Scrolls Burned by Vesuvius Are Decoded by AI–Revealing Insights by Unknown Stoic Philosopher",
-    "normalizedTitle": "yet more scrolls burned vesuvius decoded ai revealing insights unknown stoic philosopher",
-    "sourceName": "Good News Network",
-    "sourceUrl": "https://www.goodnewsnetwork.org/yet-more-scrolls-burned-by-vesuvius-decoded-by-ai-revealing-insights-by-unknown-stoic-philosopher/",
-    "publishedAt": "2026-07-03T11:00:00.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.596Z",
-    "excerpt": "More insights into Classical literature have been recovered from the burned papyrus scrolls destroyed in the same eruption that buried Pompeii.",
-    "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2025/05/scroll.jpg",
-    "category": "people",
-    "dedupGroupId": "57a72f54ba7b1f26",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "444686c3fa56ce2b",
-    "title": "In It for the Long Haul",
-    "normalizedTitle": "long haul",
-    "sourceName": "Reasons to be Cheerful",
-    "sourceUrl": "https://reasonstobecheerful.world/americas-250th-birthday-reader-responses/",
-    "publishedAt": "2026-07-03T08:00:24.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.508Z",
-    "excerpt": "As the United States celebrates its 250th birthday this weekend, many of its residents can sense the big, ideologically divided elephant in the room.",
-    "imageUrl": "https://reasonstobecheerful.world/wp-content/uploads/2026/07/shutterstock_2227481145-scaled.jpg",
-    "category": "animals",
-    "dedupGroupId": "444686c3fa56ce2b",
-    "alsoCoveredBy": []
-  },
-  {
-    "id": "a868cf4631fb2c4e",
-    "title": "What went right this week: the good news that matters",
-    "normalizedTitle": "went right this week good news that matters",
-    "sourceName": "Positive News",
-    "sourceUrl": "https://www.positive.news/society/good-news-stories-from-week-27-of-2026/",
-    "publishedAt": "2026-07-03T05:43:56.000Z",
-    "fetchedAt": "2026-07-06T04:21:34.140Z",
-    "excerpt": "Europeans breathed easier, silenced US scientists hit back, and a healthy diet was linked to lower dementia risk, plus more The post What went right this week: the good news that matters appeared first on Positive News.",
-    "imageUrl": "https://www.positive.news/wp-content/uploads/2026/07/iStock-2219017725.jpeg",
-    "category": "science",
-    "dedupGroupId": "a868cf4631fb2c4e",
     "alsoCoveredBy": []
   }
 ]
